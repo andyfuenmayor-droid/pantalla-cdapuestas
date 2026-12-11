@@ -63,20 +63,9 @@ export function AnimalitosSection({ games, onSelectGame }: AnimalitosSectionProp
                 />
               </div>
 
-              <div className="w-full shrink-0 flex flex-col items-center gap-[clamp(2px,0.28dvh,5px)]">
-                <span className="w-full text-[clamp(11px,1.25dvh,20px)] font-semibold text-white truncate leading-tight">
-                  {game.name}
-                </span>
-                <span className="inline-flex items-center gap-1.5 text-[clamp(9px,0.95dvh,14px)] text-[#94A3B8] leading-none">
-                  <span
-                    className={`w-[clamp(5px,0.58dvh,9px)] h-[clamp(5px,0.58dvh,9px)] rounded-full shrink-0 ${
-                      game.isOpen ? 'bg-[#10B981]' : 'bg-[#64748B]'
-                    }`}
-                    aria-hidden="true"
-                  />
-                  <span className="truncate">{game.statusLabel}</span>
-                </span>
-              </div>
+              <span className="w-full shrink-0 text-[clamp(11px,1.25dvh,20px)] font-semibold text-white text-center truncate leading-tight">
+                {game.name}
+              </span>
             </button>
           );
         })}
