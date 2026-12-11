@@ -120,12 +120,11 @@ export const ANIMALITOS_GAMES: AnimalitoGame[] = [
   {
     id: 'lotto-gato',
     name: 'Lotto Gato',
-    logoPath: '/logos/lotto-gato.jpg',
-    expectedFile: 'lotto-gato.jpg',
+    logoPath: '/logos/lotto-gato.png',
+    expectedFile: 'lotto-gato.png',
     statusLabel: 'Abierto',
     isOpen: true,
     active: true,
-    logoSurface: 'black',
   },
   {
     id: 'metra-bola',
