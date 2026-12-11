@@ -15,7 +15,7 @@ export function KioskHeader({ onPromoterMode, onComments }: KioskHeaderProps) {
           src={BRAND_LOGO.logoPath}
           alt={BRAND_LOGO.name}
           expectedFile={BRAND_LOGO.expectedFile}
-          className="h-full w-auto max-w-full object-contain object-left rounded-lg"
+          className="h-full w-auto max-w-full object-contain object-left"
         />
       </div>
 
