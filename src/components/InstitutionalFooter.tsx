@@ -16,7 +16,7 @@ export function InstitutionalFooter() {
             src={item.logoPath}
             alt={item.name}
             expectedFile={item.expectedFile}
-            className="h-full w-auto max-w-full object-contain rounded-md"
+            className="h-full w-auto max-w-full object-contain"
           />
         </div>
       ))}

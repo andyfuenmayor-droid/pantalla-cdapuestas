@@ -201,8 +201,8 @@ export const INSTITUTIONAL_LOGOS: InstitutionalLogo[] = [
   {
     id: 'corporacion-calendario',
     name: 'Corporación Calendario',
-    logoPath: '/logos/corporacion-calendario.jpg',
-    expectedFile: 'corporacion-calendario.jpg',
+    logoPath: '/logos/corporacion-calendario.png',
+    expectedFile: 'corporacion-calendario.png',
   },
   {
     id: 'mayor-18',
