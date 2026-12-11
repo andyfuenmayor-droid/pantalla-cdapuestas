@@ -10,18 +10,18 @@ export function TriplesSection({ games, onSelectGame }: TriplesSectionProps) {
   const activeGames = games.filter((game) => game.active);
 
   return (
-    <section aria-labelledby="section-triples" className="flex-1 min-h-0 flex flex-col gap-[clamp(6px,0.9dvh,14px)]">
+    <section aria-labelledby="section-triples" className="flex-[0.95] min-h-0 flex flex-col gap-[clamp(5px,0.8dvh,12px)]">
       <div className="shrink-0 flex items-center gap-2.5">
         <span className="w-[3px] h-[clamp(14px,1.6dvh,24px)] bg-[#F5B700] rounded-xs shrink-0" aria-hidden="true" />
         <h2
           id="section-triples"
-          className="text-[clamp(12px,1.45dvh,22px)] font-bold tracking-wide text-white uppercase leading-none"
+          className="text-[clamp(12px,1.4dvh,22px)] font-bold tracking-wide text-white uppercase leading-none"
         >
           TRIPLES Y LOTERÍAS
         </h2>
       </div>
 
-      <div className="flex-1 min-h-0 grid grid-cols-4 grid-rows-2 gap-[clamp(8px,1.1dvh,16px)]">
+      <div className="flex-1 min-h-0 grid grid-cols-4 grid-rows-2 gap-[clamp(6px,0.9dvh,14px)]">
         {activeGames.map((game) => (
           <button
             key={game.id}

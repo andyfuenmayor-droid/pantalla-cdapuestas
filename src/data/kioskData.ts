@@ -1,5 +1,7 @@
 export type QuickOperationId = 'recargar-qr' | 'pagar-qr' | 'pago-movil';
 
+export type LogoSurface = 'white' | 'black' | 'transparent';
+
 export interface QuickOperationItem {
   id: QuickOperationId;
   label: string;
@@ -13,6 +15,7 @@ export interface AnimalitoGame {
   statusLabel: string;
   isOpen: boolean;
   active: boolean;
+  logoSurface?: LogoSurface;
 }
 
 export interface TripleLotteryGame {
@@ -31,12 +34,12 @@ export interface InstitutionalLogo {
 }
 
 /**
- * Superficie para los logos de Animalitos:
- * - 'white': recomendado mientras existan logos en .jpg con fondo blanco sólido
- *   (panda-plus.jpg, guacharo-activo.jpg, granja-millonaria.jpg, granjazo.jpg).
- * - 'transparent': úsalo si reemplazas todos los logos de Animalitos por PNG con fondo transparente.
+ * Superficie predeterminada para los logos de Animalitos:
+ * - 'white': recomendado mientras existan logos en .jpg con fondo blanco sólido.
+ * - 'transparent': úsalo si todos los logos de Animalitos son PNG transparentes.
+ * Cada juego puede sobrescribirlo con `logoSurface` (ej. 'black' para Lotto Gato).
  */
-export const ANIMALITOS_LOGO_SURFACE: 'white' | 'transparent' = 'white';
+export const ANIMALITOS_LOGO_SURFACE: LogoSurface = 'white';
 
 export const BRAND_LOGO = {
   name: 'CDAPUESTAS',
@@ -63,8 +66,8 @@ export const ANIMALITOS_GAMES: AnimalitoGame[] = [
   {
     id: 'la-granjita',
     name: 'La Granjita',
-    logoPath: '/logos/la-granjita.png',
-    expectedFile: 'la-granjita.png',
+    logoPath: '/logos/la-granjita.jpg',
+    expectedFile: 'la-granjita.jpg',
     statusLabel: 'Abierto',
     isOpen: true,
     active: true,
@@ -112,7 +115,26 @@ export const ANIMALITOS_GAMES: AnimalitoGame[] = [
     expectedFile: 'zoologico-activo.png',
     statusLabel: 'Abierto',
     isOpen: true,
-    active: false,
+    active: true,
+  },
+  {
+    id: 'lotto-gato',
+    name: 'Lotto Gato',
+    logoPath: '/logos/lotto-gato.jpg',
+    expectedFile: 'lotto-gato.jpg',
+    statusLabel: 'Abierto',
+    isOpen: true,
+    active: true,
+    logoSurface: 'black',
+  },
+  {
+    id: 'metra-bola',
+    name: 'Metra Bola',
+    logoPath: '/logos/metra-bola.jpg',
+    expectedFile: 'metra-bola.jpg',
+    statusLabel: 'Abierto',
+    isOpen: true,
+    active: true,
   },
 ];
 
@@ -207,5 +229,4 @@ export const INSTITUTIONAL_LOGOS: InstitutionalLogo[] = [
  */
 export const EXTRA_AVAILABLE_LOGOS = [
   { id: 'compra-y-gana', name: 'Compra y Gana', logoPath: '/logos/compra-y-gana.jpg' },
-  { id: 'metra-bola', name: 'Metra Bola', logoPath: '/logos/metra-bola.jpg' },
 ] as const;

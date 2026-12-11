@@ -13,11 +13,15 @@ npm.cmd run build
 
 ## Activos de logos (`public/logos/`)
 
-### Cargados actualmente
+### Cargados actualmente (17)
+- `la-granjita.jpg` — La Granjita
 - `panda-plus.jpg` — Panda Plus
 - `guacharo-activo.jpg` — Guácharo Activo
 - `granja-millonaria.jpg` — Granja Millonaria
 - `granjazo.jpg` — Granjazo
+- `zoologico-activo.png` — Zoológico Activo
+- `lotto-gato.jpg` — Lotto Gato
+- `metra-bola.jpg` — Metra Bola
 - `triple-tachira.jpg` — Triple Táchira
 - `chance.png` — Chance
 - `triple-zulia.png` — Triple Zulia
@@ -27,13 +31,10 @@ npm.cmd run build
 - `triple-dorado.jpg` — Triple Dorado
 - `triple-caracas.jpg` — Triple Caracas
 - `compra-y-gana.jpg` — Compra y Gana (disponible en catálogo extra)
-- `metra-bola.jpg` — Metra Bola (disponible en catálogo extra)
 
-### Pendientes por agregar en `public/logos/`
+### Pendientes por agregar en `public/logos/` (6)
 - `cdapuestas.png` — Logo oficial de CDAPUESTAS (Header)
 - `lotto-activo.png` — Lotto Activo
-- `la-granjita.png` — La Granjita
-- `zoologico-activo.png` — Zoológico Activo (opcional en catálogo)
 - `corporacion-calendario.png` — Footer institucional
 - `mayor-18.png` — Footer institucional (+18)
 - `loteria.png` — Footer institucional (Lotería)
