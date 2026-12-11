@@ -51,7 +51,7 @@ export function App() {
 
   const handleSelectTriple = (game: TripleLotteryGame) => {
     setSelection({
-      category: 'Triples y Loterías',
+      category: 'Triple y Terminales',
       title: game.name,
       detail: `Lotería seleccionada (${game.id}). Handler listo para pantalla de jugada.`,
     });

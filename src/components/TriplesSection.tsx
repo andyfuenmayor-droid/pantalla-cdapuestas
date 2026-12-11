@@ -17,7 +17,7 @@ export function TriplesSection({ games, onSelectGame }: TriplesSectionProps) {
           id="section-triples"
           className="text-[clamp(12px,1.4dvh,22px)] font-bold tracking-wide text-white uppercase leading-none"
         >
-          TRIPLES Y LOTERÍAS
+          TRIPLE Y TERMINALES
         </h2>
       </div>
 

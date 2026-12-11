@@ -15,6 +15,6 @@ npm.cmd run build
 
 - **Header:** `cdapuestas.png` (PNG transparente)
 - **Animalitos (9):** `lotto-activo.png`, `la-granjita.jpg`, `panda-plus.jpg`, `guacharo-activo.jpg`, `granja-millonaria.jpg`, `granjazo.jpg`, `zoologico-activo.png`, `lotto-gato.png`, `metra-bola.jpg`
-- **Triples y Loterías (8):** `triple-tachira.jpg`, `chance.png`, `triple-zulia.png`, `triple-zamorano.jpg`, `triple-caliente.jpg`, `triple-lago.png`, `triple-dorado.jpg`, `triple-caracas.jpg`
+- **Triple y Terminales (8):** `triple-tachira.jpg`, `chance.png`, `triple-zulia.png`, `triple-zamorano.jpg`, `triple-caliente.jpg`, `triple-lago.png`, `triple-dorado.jpg`, `triple-caracas.jpg`
 - **Promociones (Compra y Gana):** `compra-y-gana.jpg`
 - **Footer institucional (4, PNG transparentes):** `corporacion-calendario.png`, `mayor-18.png`, `loteria.png`, `conalot.png`
