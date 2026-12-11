@@ -35,9 +35,9 @@ export function NonWinnersBanner({ onRegister }: NonWinnersBannerProps) {
       <button
         type="button"
         onClick={onRegister}
-        className="shrink-0 bg-[#F5B700] text-[#111317] font-bold text-[clamp(11px,1.35dvh,20px)] tracking-wide px-[clamp(16px,2.2vw,32px)] py-[clamp(8px,1.1dvh,16px)] rounded-lg transition-transform duration-100 active:scale-[0.98]"
+        className="shrink-0 whitespace-nowrap bg-[#F5B700] text-[#111317] font-bold text-[clamp(11px,1.3dvh,19px)] tracking-wide px-[clamp(14px,2vw,28px)] py-[clamp(8px,1.1dvh,16px)] rounded-lg transition-transform duration-100 active:scale-[0.98]"
       >
-        REGISTRAR
+        REGISTRA TU TICKET
       </button>
     </section>
   );
