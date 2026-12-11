@@ -1,0 +1,40 @@
+import { Ticket } from 'lucide-react';
+
+interface NonWinnersBannerProps {
+  onRegister: () => void;
+}
+
+export function NonWinnersBanner({ onRegister }: NonWinnersBannerProps) {
+  return (
+    <section
+      aria-label="No ganadores y promociones"
+      className="shrink-0 bg-[#1A1D24] border border-[#F5B700] rounded-xl px-[clamp(12px,1.6vw,24px)] py-[clamp(8px,1.1dvh,18px)] flex items-center justify-between gap-3"
+    >
+      <div className="min-w-0 flex items-center gap-[clamp(10px,1.2vw,18px)]">
+        <div className="w-[clamp(32px,3.6dvh,54px)] h-[clamp(32px,3.6dvh,54px)] rounded-lg bg-[#111317] border border-[#2B303B] flex items-center justify-center shrink-0">
+          <Ticket
+            className="w-[clamp(18px,2.1dvh,30px)] h-[clamp(18px,2.1dvh,30px)] text-[#F5B700]"
+            strokeWidth={1.9}
+          />
+        </div>
+
+        <div className="min-w-0 flex flex-col">
+          <span className="text-[clamp(12px,1.45dvh,22px)] font-bold text-white uppercase leading-tight truncate">
+            NO GANADORES
+          </span>
+          <span className="text-[clamp(10px,1.15dvh,17px)] text-[#94A3B8] leading-tight truncate">
+            Escanea tu ticket y participa
+          </span>
+        </div>
+      </div>
+
+      <button
+        type="button"
+        onClick={onRegister}
+        className="shrink-0 bg-[#F5B700] text-[#111317] font-bold text-[clamp(11px,1.35dvh,20px)] tracking-wide px-[clamp(16px,2.2vw,32px)] py-[clamp(8px,1.1dvh,16px)] rounded-lg transition-transform duration-100 active:scale-[0.98]"
+      >
+        REGISTRAR
+      </button>
+    </section>
+  );
+}
