@@ -9,13 +9,13 @@ interface KioskHeaderProps {
 
 export function KioskHeader({ onPromoterMode, onComments }: KioskHeaderProps) {
   return (
-    <header className="shrink-0 flex items-center justify-between gap-3 h-[clamp(44px,5dvh,84px)] pb-1 border-b border-[#2B303B]">
-      <div className="h-[clamp(30px,3.6dvh,56px)] w-[clamp(140px,32%,280px)] flex items-center justify-start">
+    <header className="shrink-0 flex items-center justify-between gap-3 h-[clamp(48px,5.4dvh,88px)] pb-1.5 border-b border-[#2B303B]">
+      <div className="h-[clamp(36px,4.2dvh,64px)] max-w-[46%] flex items-center justify-start">
         <LogoImage
           src={BRAND_LOGO.logoPath}
           alt={BRAND_LOGO.name}
           expectedFile={BRAND_LOGO.expectedFile}
-          className="h-full w-auto max-w-full object-contain object-left"
+          className="h-full w-auto max-w-full object-contain object-left rounded-lg"
         />
       </div>
 

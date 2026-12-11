@@ -43,8 +43,8 @@ export const ANIMALITOS_LOGO_SURFACE: LogoSurface = 'white';
 
 export const BRAND_LOGO = {
   name: 'CDAPUESTAS',
-  logoPath: '/logos/cdapuestas.png',
-  expectedFile: 'cdapuestas.png',
+  logoPath: '/logos/cdapuestas.jpg',
+  expectedFile: 'cdapuestas.jpg',
 } as const;
 
 export const QUICK_OPERATIONS: QuickOperationItem[] = [
