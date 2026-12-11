@@ -224,9 +224,8 @@ export const INSTITUTIONAL_LOGOS: InstitutionalLogo[] = [
   },
 ];
 
-/**
- * Logos adicionales ya guardados en public/logos/ y disponibles para futuras secciones o reemplazos.
- */
-export const EXTRA_AVAILABLE_LOGOS = [
-  { id: 'compra-y-gana', name: 'Compra y Gana', logoPath: '/logos/compra-y-gana.jpg' },
-] as const;
+export const COMPRA_Y_GANA_LOGO = {
+  name: 'Compra y Gana',
+  logoPath: '/logos/compra-y-gana.jpg',
+  expectedFile: 'compra-y-gana.jpg',
+} as const;

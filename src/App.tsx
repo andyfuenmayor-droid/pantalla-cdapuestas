@@ -60,7 +60,7 @@ export function App() {
   const handleRegisterNonWinner = () => {
     setSelection({
       category: 'Promociones',
-      title: 'Registrar Ticket No Ganador',
+      title: 'Compra y Gana',
       detail: 'Handler listo para activar el escáner QR/código de barras del kiosko.',
     });
   };

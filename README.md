@@ -11,31 +11,10 @@ npm.cmd run typecheck
 npm.cmd run build
 ```
 
-## Activos de logos (`public/logos/`)
+## Activos de logos (`public/logos/`) — 100% completos (23)
 
-### Cargados actualmente (22)
-- `cdapuestas.jpg` — Logo oficial de CDAPUESTAS (Header)
-- `corporacion-calendario.png` — Corporación Calendario (Footer, PNG transparente)
-- `loteria.png` — Lotería de Cojedes (Footer, PNG transparente)
-- `conalot.png` — CONALOT (Footer, PNG transparente)
-- `lotto-activo.png` — Lotto Activo
-- `la-granjita.jpg` — La Granjita
-- `panda-plus.jpg` — Panda Plus
-- `guacharo-activo.jpg` — Guácharo Activo
-- `granja-millonaria.jpg` — Granja Millonaria
-- `granjazo.jpg` — Granjazo
-- `zoologico-activo.png` — Zoológico Activo
-- `lotto-gato.jpg` — Lotto Gato
-- `metra-bola.jpg` — Metra Bola
-- `triple-tachira.jpg` — Triple Táchira
-- `chance.png` — Chance
-- `triple-zulia.png` — Triple Zulia
-- `triple-zamorano.jpg` — Triple Zamorano
-- `triple-caliente.jpg` — Triple Caliente
-- `triple-lago.png` — Triple Lago
-- `triple-dorado.jpg` — Triple Dorado
-- `triple-caracas.jpg` — Triple Caracas
-- `compra-y-gana.jpg` — Compra y Gana (disponible en catálogo extra)
-
-### Pendientes por agregar en `public/logos/` (1)
-- `mayor-18.png` — Footer institucional (+18)
+- **Header:** `cdapuestas.jpg`
+- **Animalitos (9):** `lotto-activo.png`, `la-granjita.jpg`, `panda-plus.jpg`, `guacharo-activo.jpg`, `granja-millonaria.jpg`, `granjazo.jpg`, `zoologico-activo.png`, `lotto-gato.jpg`, `metra-bola.jpg`
+- **Triples y Loterías (8):** `triple-tachira.jpg`, `chance.png`, `triple-zulia.png`, `triple-zamorano.jpg`, `triple-caliente.jpg`, `triple-lago.png`, `triple-dorado.jpg`, `triple-caracas.jpg`
+- **Promociones (Compra y Gana):** `compra-y-gana.jpg`
+- **Footer institucional (4, PNG transparentes):** `corporacion-calendario.png`, `mayor-18.png`, `loteria.png`, `conalot.png`
