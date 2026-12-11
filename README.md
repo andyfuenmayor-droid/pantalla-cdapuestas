@@ -13,9 +13,10 @@ npm.cmd run build
 
 ## Activos de logos (`public/logos/`)
 
-### Cargados actualmente (20)
+### Cargados actualmente (21)
 - `cdapuestas.jpg` — Logo oficial de CDAPUESTAS (Header)
 - `corporacion-calendario.jpg` — Corporación Calendario (Footer)
+- `conalot.png` — CONALOT (Footer)
 - `lotto-activo.png` — Lotto Activo
 - `la-granjita.jpg` — La Granjita
 - `panda-plus.jpg` — Panda Plus
@@ -35,7 +36,6 @@ npm.cmd run build
 - `triple-caracas.jpg` — Triple Caracas
 - `compra-y-gana.jpg` — Compra y Gana (disponible en catálogo extra)
 
-### Pendientes por agregar en `public/logos/` (3)
+### Pendientes por agregar en `public/logos/` (2)
 - `mayor-18.png` — Footer institucional (+18)
 - `loteria.png` — Footer institucional (Lotería)
-- `conalot.png` — Footer institucional (CONALOT)
